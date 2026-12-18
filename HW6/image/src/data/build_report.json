@@ -1,0 +1,66 @@
+{
+ "coverage_bounds": [
+  104.9606,
+  -5.59958,
+  119.9267,
+  4.404166
+ ],
+ "fires": {
+  "2022": 11084,
+  "2023": 71091,
+  "2024": 24919,
+  "2025": 19537,
+  "2026": 306609
+ },
+ "facilities": {
+  "school_way_or_relation": 3207,
+  "hospital_way_or_relation": 175
+ },
+ "generated_utc": "2026-12-18T02:20:49Z",
+ "roads": {
+  "non_motorised_excluded": 22081,
+  "source_features": 570594,
+  "pieces": 605564
+ },
+ "road_classes_exported": {
+  "residential": 263825,
+  "service": 196428,
+  "track": 30642,
+  "unclassified": 22467,
+  "living_street": 12310,
+  "tertiary": 9160,
+  "trunk": 5268,
+  "secondary": 3215,
+  "primary": 2064,
+  "trunk_link": 789,
+  "track_grade3": 731,
+  "tertiary_link": 481,
+  "secondary_link": 338,
+  "primary_link": 279,
+  "track_grade5": 149,
+  "track_grade4": 118,
+  "motorway": 117,
+  "motorway_link": 78,
+  "track_grade2": 40,
+  "track_grade1": 6,
+  "busway": 5,
+  "unknown": 3
+ },
+ "buildings": {
+  "source_features": 3143119,
+  "duplicate_or_overlaid_removed": 1282,
+  "kept_records": 3141837
+ },
+ "population": {
+  "tiles": 71,
+  "extent": [
+   107.9920829279946,
+   -5.900416440018226,
+   118.99208288442601,
+   5.09958351571127
+  ],
+  "sum_of_cells": 16671927.774974843,
+  "cells_kept": 63090533,
+  "cells_cropped": 111149467
+ }
+}

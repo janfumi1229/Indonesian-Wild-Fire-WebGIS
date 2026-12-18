@@ -1,0 +1,69 @@
+{
+ "palangka_raya_box": {
+  "coverage": "full",
+  "building_area_m2": 2550978.110533306,
+  "building_count": 13994,
+  "road_length_by_class_m": {
+   "tertiary": 21927.97051784774,
+   "trunk": 10695.880467964997,
+   "residential": 104624.69607291327,
+   "secondary": 13601.493885315735,
+   "unclassified": 1759.7101856491336,
+   "living_street": 1263.9517124340884,
+   "secondary_link": 245.56840525850586,
+   "service": 50760.14990516611,
+   "primary": 3915.964782859788,
+   "trunk_link": 662.4825580548971,
+   "tertiary_link": 116.06478186687352,
+   "track": 2009.2635861898373,
+   "primary_link": 69.85576543315615
+  },
+  "road_surface_m2": 655350.3055587849,
+  "loss_usd": 1391234257.7808547,
+  "hospitals": 5,
+  "schools": 38,
+  "ms": 203
+ },
+ "banjarmasin_concave": {
+  "coverage": "full",
+  "building_area_m2": 8438879.00607913,
+  "building_count": 72762,
+  "road_length_by_class_m": {
+   "primary": 12365.582340939298,
+   "tertiary": 37694.16683786229,
+   "secondary": 11657.247907395978,
+   "residential": 226874.88946446628,
+   "trunk": 24023.191943965034,
+   "living_street": 104500.36204913678,
+   "service": 50979.49317141709,
+   "trunk_link": 508.1836663105691,
+   "unclassified": 3859.380693348261,
+   "tertiary_link": 253.29458456538387,
+   "track": 76.9493558714249,
+   "secondary_link": 14.377141357296384,
+   "primary_link": 272.3345176184807
+  },
+  "road_surface_m2": 1400046.0576731218,
+  "loss_usd": 4552311275.916914,
+  "hospitals": 9,
+  "schools": 116,
+  "ms": 510
+ },
+ "rural_triangle": {
+  "coverage": "full",
+  "building_area_m2": 9751.716889845991,
+  "building_count": 33,
+  "road_length_by_class_m": {
+   "service": 109430.91676737976,
+   "track": 38721.81526562511,
+   "unclassified": 6459.384071762932,
+   "trunk": 1355.5416610767393,
+   "residential": 3242.266776110411
+  },
+  "road_surface_m2": 348642.33458781266,
+  "loss_usd": 27866774.419701666,
+  "hospitals": 0,
+  "schools": 0,
+  "ms": 33
+ }
+}

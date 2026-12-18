@@ -1,0 +1,19 @@
+# Patterns start with "/" so they match only at the project root. (Windows ignores letter case,
+# so a bare "Data/" would also hide docs/data/ and HW6/image/src/data/.)
+
+# original source datasets (3.8 GB) and raw downloads
+/Data/
+/scripts/raw/ghsl/
+/scripts/raw/*.vrt
+
+# coursework submissions and report (contain personal details)
+/HW/
+/report/
+
+# large generated tiles: the published copies live in docs/data/
+/HW6/image/src/data/buildings/
+/HW6/image/src/data/roads/
+/HW6/image/src/data/population/
+
+__pycache__/
+*.pyc

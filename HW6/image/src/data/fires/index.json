@@ -1,0 +1,56 @@
+{
+ "source_file": "Data/kalimantan_fire_2022_2026_aug_oct.geojson",
+ "fields": {
+  "lon": "longitude (EPSG:4326)",
+  "lat": "latitude (EPSG:4326)",
+  "frp": "fire radiative power, MW (source field frp_mw)",
+  "t": "observation time, minutes since 1970-01-01 00:00 UTC (source field observed_at_utc)"
+ },
+ "years": {
+  "2022": {
+   "file": "fires_2022.json",
+   "count": 11084,
+   "monthly": {
+    "8": 7278,
+    "9": 3179,
+    "10": 627
+   }
+  },
+  "2023": {
+   "file": "fires_2023.json",
+   "count": 71091,
+   "monthly": {
+    "8": 22538,
+    "9": 26608,
+    "10": 21945
+   }
+  },
+  "2024": {
+   "file": "fires_2024.json",
+   "count": 24919,
+   "monthly": {
+    "8": 3795,
+    "9": 17102,
+    "10": 4022
+   }
+  },
+  "2025": {
+   "file": "fires_2025.json",
+   "count": 19537,
+   "monthly": {
+    "8": 7456,
+    "9": 9263,
+    "10": 2818
+   }
+  },
+  "2026": {
+   "file": "fires_2026.json",
+   "count": 306609,
+   "monthly": {
+    "8": 91070,
+    "9": 111809,
+    "10": 103730
+   }
+  }
+ }
+}

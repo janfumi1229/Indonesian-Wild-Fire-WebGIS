@@ -1,0 +1,141 @@
+{
+ "extent": [
+  12089000.0,
+  -568750.0,
+  13245750.0,
+  491250.0
+ ],
+ "size": [
+  4627,
+  4240
+ ],
+ "resolution": 250,
+ "classes": [
+  {
+   "value": 1,
+   "color": [
+    107,
+    174,
+    214
+   ],
+   "label": "Water"
+  },
+  {
+   "value": 2,
+   "color": [
+    49,
+    163,
+    84
+   ],
+   "label": "Trees"
+  },
+  {
+   "value": 3,
+   "color": [
+    173,
+    221,
+    142
+   ],
+   "label": "Grass"
+  },
+  {
+   "value": 4,
+   "color": [
+    158,
+    154,
+    200
+   ],
+   "label": "Flooded vegetation"
+  },
+  {
+   "value": 5,
+   "color": [
+    247,
+    252,
+    185
+   ],
+   "label": "Crops"
+  },
+  {
+   "value": 6,
+   "color": [
+    254,
+    196,
+    79
+   ],
+   "label": "Scrub/shrub"
+  },
+  {
+   "value": 7,
+   "color": [
+    252,
+    146,
+    114
+   ],
+   "label": "Built area"
+  },
+  {
+   "value": 8,
+   "color": [
+    156,
+    156,
+    156
+   ],
+   "label": "Bare ground"
+  },
+  {
+   "value": 9,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "label": "Clouds"
+  },
+  {
+   "value": 10,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "label": "Clouds"
+  },
+  {
+   "value": 11,
+   "color": [
+    1,
+    70,
+    54
+   ],
+   "label": "Industrial palm oil"
+  },
+  {
+   "value": 12,
+   "color": [
+    2,
+    129,
+    138
+   ],
+   "label": "Smallholder palm oil"
+  },
+  {
+   "value": 13,
+   "color": [
+    104,
+    104,
+    104
+   ],
+   "label": "Roads"
+  },
+  {
+   "value": 14,
+   "color": [
+    239,
+    59,
+    44
+   ],
+   "label": "Buildings"
+  }
+ ]
+}
